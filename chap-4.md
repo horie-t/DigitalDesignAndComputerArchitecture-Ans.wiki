@@ -227,3 +227,10 @@ Vivadoの画面で、以下のようにします。
 ボードの右下のLEDが点灯します。
 
 再度、書き込むときは、ボードのPROGボタンを押して、書き込みできるようにしてから、Vivadoの操作を行います。
+
+作成したプロジェクトは、
+
+https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/4-0_LEDLighting
+
+にコミットしました。
+(本当は、プロジェクトのディレクトリ毎GitやSubversionにコミットするのは推薦されていないのですが、初めなので…)
