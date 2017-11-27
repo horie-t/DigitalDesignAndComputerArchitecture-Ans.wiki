@@ -194,6 +194,9 @@ Vivadoの方での定義が終わったので、いよいよ開発ボートと�
 
 ボードをUSBケーブルで、パソコンに接続するときはジャンパー・ピンを設定する必要があります。リファレンス・マニュアルに記載のある、「Power select jumper and battery header」、「External configuration jumper」と「Programming mode jumper」のジャンパーを以下の写真のように設定します。
 
+![jumper_pin_1](https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/raw/master/images/4-0/IMG_20151103_165208.jpg)
+![jumper_pin_2](https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/raw/master/images/4-0/IMG_20151103_165123.jpg)
+
 これで、Power select jumperの設定により、USBから電力供給されるようになります。
 
 External configuration jumperとProgramming mode jumperの設定により、USB経由で回路を構成されるようになります。
