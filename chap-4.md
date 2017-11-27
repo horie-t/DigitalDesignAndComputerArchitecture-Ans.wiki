@@ -161,7 +161,7 @@ Nexys 4 DDRに乗っているFPGAの形名は、Reference Manualにあるよう�
 
 これで、SystemVerilogのファイルでのハードウェアの記述は完成しました。
 
-## 制約ファイルの作成
+### 制約ファイルの作成
 
 FPGA内部の回路定義はできました。ただ、これだけでは、外部のスイッチやLEDとどのように繋いでいけばいいかわかりません。このために、Verilogファイルと外部回路との関係(制約)を記述したファイルが必要になります。
 
@@ -204,8 +204,10 @@ External configuration jumperとProgramming mode jumperの設定により、USB�
 
 次に、Vivadoの画面で以下のようにボードを認識させます。
 
-1. 左下の[Open Hardware Manager]をクリックします。
-2. [Hardware Manager]の[Hardware]ペインで[Auto Connect]ボタンをクリック
+
+1. [Flow Navigator]の[PROGRAM AND DEBUG]の[Open Hardware Manager]をクリック
+2. [Open Target]をクリックして、[Auto Connect]を選択
+
 
 これで、自動的にボートが表示されます。
 
@@ -223,3 +225,5 @@ Vivadoの画面で、以下のようにします。
 6. [Program Device]ダイアログで、[Bitstream file]を選択(デフォルトのままでOK)し、[Program]をクリック
 
 ボードの右下のLEDが点灯します。
+
+再度、書き込むときは、ボードのPROGボタンを押して、書き込みできるようにしてから、Vivadoの操作を行います。
