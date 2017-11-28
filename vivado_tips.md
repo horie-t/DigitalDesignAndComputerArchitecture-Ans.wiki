@@ -31,3 +31,17 @@ Git等のコード・リポジトリからチェックアウトした直後に�
     例)
     vivado -mode batch -source bar.tcl
 
+## Vivadoのプロジェクトをコマンド・ラインから作成する
+
+プロジェクト作成のウィザードが面倒なので、[create_prj.tcl](https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/blob/master/scripts/create_prj.tcl)と言うTclスクリプトを作成しました。
+
+このスクリプトを、以下のように実行します。
+
+    書式)
+    vivado -mode batch -source path/to/scripts/create_prj.tcl -tclargs プロジェクト名 プロジェクト作成ディレクトリ FPGA型番
+    例)
+    vivado -mode batch -source path/to/scripts/create_prj.tcl -tclargs 4-0_LED_Lighting chap4/4-0_LED_Lighting xc7a100tcsg324-1
+
+2番目の引数が省略された場合は、カレント・ディレクトリになります。
+
+3番目の引数が省略された場合は、xc7a100tcsg324-1になります。(デフォルト値を変えたい場合は、create_prj.tclのset part_name "xc7a100tcsg324-1"を変更してください。)
