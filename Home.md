@@ -18,6 +18,9 @@
 
 参考になりそうなWebページのURLです。
 
+## [[Vivado Tips|vivado_tips]]
+
+Xilinx社のFPGA開発ツールのVivadoのTipsです。
 
 ## 第1章 ゼロからイチへ
 
