@@ -233,10 +233,10 @@ Vivadoの画面で、以下のようにします。
 
 作成したプロジェクトは、
 
-https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/4-0_LEDLighting
-
+https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/chap4/4-0_LEDLighting
 にコミットしました。
-(本当は、プロジェクトのディレクトリ毎GitやSubversionにコミットするのは推薦されていないのですが、初めなので…)
+
+(本当は、プロジェクトのディレクトリ毎GitやSubversionにコミットするのは推薦されていません。Gitを使ったやり方は次節で行います。)
 
 ## 入力と出力
 
@@ -321,6 +321,5 @@ Gitからcheckoutした後は、Tclファイルのあるディレクトリに移
 
 このプロジェクトは、以下にコミットしました。
 
-https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/4-1_Sillyfunction
+https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/chap4/4-1_Sillyfunction
 
-これ以上、本文のコードをコミットすると著作権的にマズそうなので、コミットしません。
