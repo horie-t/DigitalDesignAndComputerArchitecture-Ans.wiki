@@ -34,8 +34,12 @@
 作成後、ソースをプロジェクトに追加します。この時、[Add Sources]ウィザードで、[Add or create simulation sources]のラジオ・ボタンを選択して、シミュレーションのソースとして追加するようにします。
 
 追加に、[Flow Navigator]の[SIMULATION]の[Run Simulation]を選択し、ポップアップ・メニューの[Run Behavioral Simulation]を選択します。シミュレーション結果の波形のペインにある[Zoom Fit]アイコン(四隅に向けて矢印が描画)をクリックして、全体を表示させると、シミュレータへの入力と出力の波形が確認できます。
-(尚、記述例4.38のエラーの出力は、ウィンド下部のTcl Consoleに「ERORR:」とさり気なく表示されます) 
+
 
 このプロジェクトを以下にコミットしています。
 
 https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/chap4/4-37_SillyfuncTestbench1
+
+## 補足
+1. 記述例4.38のエラーの出力は、ウィンド下部のTcl Consoleに「ERORR:」とさり気なく表示されます。
+2. 記述例4.39のテスト・ベクタ・ファイルは、テスト・ベンチのコードと同じディレクトリに作成し、シミュレーションのソースの追加時に、[File of type]を、[All Files]に変更して、example.tvファイルもプロジェクトに追加します。
