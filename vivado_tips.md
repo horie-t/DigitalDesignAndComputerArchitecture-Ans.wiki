@@ -4,7 +4,7 @@ Xilinx社の開発ツールのVivadoのTipsを記載します。
 
 ## [Vivado ユーザー・ガイド](https://japan.xilinx.com/products/design-tools/vivado.html?resultsTablePreSelect=documenttype:User%20Guides#documentation)
 
-せめて、日本語訳のあるものぐらいは、目を通しておくべきなのかも。
+Tips云々の前に、せめて、日本語訳のあるものぐらいは、目を通しておくべきなのかも。
 
 ## プロジェクト名を指定して、Vivadoを起動する
 
