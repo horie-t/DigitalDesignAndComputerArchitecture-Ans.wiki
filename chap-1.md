@@ -21,3 +21,9 @@ sudo apt-get install xcircuit
 ```
 xcircut
 ```
+
+### 操作方法
+
+使い方は、日本語だと『Linuxで科学しよう』の[XCircuit](http://www.mlb.co.jp/linux/science/xcircuit/index.html)あたりぐらいしか参考にならない。後は、本家の方を読む必要がある。
+
+Xウィンドウ育ちのアプリなんで、中ボタンを多用していて、使いにくいかも。
