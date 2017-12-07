@@ -62,7 +62,13 @@ Texファイルから、DVIファイルを作成します。
      dvipng -q -D 144 -T tight -o NAND.png NAND.dvi
 
 4. 画像の公開。
-[GitHub Pages](https://pages.github.com/)で、公開する
+[GitHub Pages](https://pages.github.com/)で公開し、Wikiページから参照する。
+
+### スクリプトによる自動化
+
+Texファイルを作成して、コンパイル、PNG変換とやるのは面倒なので、Texの数式部分だけを読み込んで、画像を生成するスクリプトを作成しました。
+
+https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/blob/master/scripts/eqn2png.sh
 
 ## 蛇足
 
