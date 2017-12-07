@@ -7,7 +7,7 @@
 
 ### XCircuitのインストール
 
-回路図を描く問題があるので、回路図描画ソフトとして[XCircuit](http://opencircuitdesign.com/xcircuit/)を使ってみました。
+回路図を描く問題があるので、回路図描画ソフトとして[XCircuit](http://opencircuitdesign.com/xcircuit/)を使ってみました。回路図のファイルは、PostScriptファイルとして保存しますが、SVG形式でエクスポートできます。
 
 Ubuntu 16.04では、パッケージがあるので、apt-getコマンドでインストールします。
 ```
