@@ -25,3 +25,7 @@
 
 <a href="http://www.codecogs.com/eqnedit.php?latex=Y&space;=&space;\overline{AB}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?Y&space;=&space;\overline{AB}" title="Y = \overline{AB}" /></a>
 
+## 奇数番号の解答
+
+https://booksite.elsevier.com/9780123944245/harris_solutions_odd.pdf
+
