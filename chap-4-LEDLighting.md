@@ -147,5 +147,5 @@ Vivadoの画面で、以下のようにします。
 https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/chap4/4-0_LEDLighting
 にコミットしました。
 
-(本当は、プロジェクトのディレクトリ毎GitやSubversionにコミットするのは推薦されていません。Gitを使ったやり方は次節で行います。)
+(本当は、プロジェクトのディレクトリ毎GitやSubversionにコミットするのは推薦されていません。Gitを使ったやり方は[[chap-4-in-out]]で行います。)
 
