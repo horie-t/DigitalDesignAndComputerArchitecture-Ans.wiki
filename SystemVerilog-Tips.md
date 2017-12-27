@@ -60,7 +60,12 @@ valueの途中に、アンダースコアを入れてもよい。(無視され�
 
 ## テストベンチ
 
+典型的なテストベンチのパターンは以下の通り。クロックを生成させて、initialでテスト・ベクタを読み込み、posエッジで入力を与えて、negエッジで出力をチェックする。
+
 ```verilog
+/**
+ * デバイスFooのテスト・ベンチ
+ */
 module Foo_Testbench();
    logic clk;			// クロック信号
 
@@ -69,6 +74,7 @@ module Foo_Testbench();
    logic [31:0] vectornum, errors; // テストベクタカウンタ、エラー数
    logic [14:0] testvectors[100:0]; // テストベクタ(入力と期待値のビット幅の和)
 
+   // テスト対象のデバイスをインスタンス化
    Foo foo(in, out);
    
    // クロックの生成
