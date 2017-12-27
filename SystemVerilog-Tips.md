@@ -57,3 +57,59 @@ valueの途中に、アンダースコアを入れてもよい。(無視され�
     logic [7:0] y;
     assign y = {a[2:1], {2{b[1:0]}}, 2b'10};
 
+
+## テストベンチ
+
+```verilog
+module Foo_Testbench();
+   logic clk;			// クロック信号
+
+   logic [7:0] in, out, out_expected; // 入力、出力、期待値出力信号
+   
+   logic [31:0] vectornum, errors; // テストベクタカウンタ、エラー数
+   logic [14:0] testvectors[100:0]; // テストベクタ(入力と期待値のビット幅の和)
+
+   Foo foo(in, out);
+   
+   // クロックの生成
+   always
+     begin
+	clk = 1; #5; clk = 0; #5;
+     end
+   
+   // テスト開始時、テスト・ベクタを読み込む
+   initial begin
+      $readmemh("Foo.tv", testvectors); // 16進数のテスト・ベクタの場合。2進数の時は$readmemb
+      vectornum = 0;
+      errors = 0;
+   end
+   
+   // クロックの立ち上がりエッジでテスト・ベクタを与える
+   always @(posedge clk)
+     begin
+	#1; {in, out_expected} = testvectors[vectornum];
+     end
+   
+   // クロックの立ち下がりエッジで結果をチェック
+   always @(negedge clk)
+     begin
+	if (out !== out_expected) 
+	  begin
+	     $display("Error: inputs = %h", in);
+	     $display(" output = %h (%h expected)", out, out_expected);
+	     errors = errors + 1;
+	  end
+
+	vectornum = vectornum + 1;
+	if (testvectors[vectornum] === 14'bx)
+	  begin
+	     $display("%d test completed with %d errors", vectornum, errors);
+	     $finish;
+	  end
+
+     end // always @ (negedge clk)
+
+endmodule
+```
+
+テストベクタ・ファイルでは、数値、数値の区切り用の「_」(無視される)、タブ、コメント(SystemVerilogでのコメント形式)を使える。
