@@ -142,6 +142,25 @@ Vivadoの画面で、以下のようにします。
 
 再度、書き込むときは、ボードのPROGボタンを押して、書き込みできるようにしてから、Vivadoの操作を行います。
 
+## コンフィグROMに書き込んで、FPGA起動時に回路をロードさせる
+
+上記の方法で、FPGAのコンフィグレーションを行うと、FPGAボードの電源をOFFにすると内容が消えてしまいます。
+コンフィグレーション用のROMに書き込むと、電源がOFFになっても消えなくなります。
+
+コンフィグROMへの書き込みは、以下のように行います。
+
+1. [Tools]メニューから[Settings...]を選択し、[Settings]ダイアログを表示
+2. ダイアログの左の[Project Settings]の[Bitstream]を選択し、右の[-bin file*]にチェックし、[OK]をクリック
+3. [Generate BitStream]でコンフィグレーション・ファイルを生成
+4. [Hardware Manager]の画面の、[xc7a100t_0]を右クリックし、[Add Configuration Device...]を選択
+5. [Add Configuration Device]ダイアログで、[Manufacturer]で、[Spansion]を選択し、[Density(Mb)]で[128]を選択し、[s25f128sxxxxxx0-spi-x1_x2_x4]を選択し、OKをクリック
+6. [Hardware]画面に追加された、[s25f128sxxxxxx0-spi-x1_x2_x4]を右クリックし、[Program Configuration Memory Device...]を選択
+7. ダイアログで、[Configuration file]をプロジェクトディレクトリの[プロジェクト名.runs/impl_1]のディレクトリにある.binファイルを選択し、[OK]をクリック
+
+書き込みが完了したら、ボードの電源をOFFにし、[JP1]ジャンパー・ピンをQSPIに切り替えて、電源をONにすると、コンフィグROMから起動するようになります。
+
+## 作成したプロジェクトについて
+
 作成したプロジェクトは、
 
 https://github.com/horie-t/DigitalDesignAndComputerArchitecture-Ans/tree/master/chap4/4-0_LEDLighting
