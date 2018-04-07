@@ -11,9 +11,7 @@
 
 を組み合わせて、ドキュメント化するのが良さそう。
 
-[SystemVerilog、VerilogをDoxygenでドキュメント化する](http://fpga.blog.jp/archives/14042402.html)の手順を参考に。
-
-http://fpga.blog.jp/archives/14042402.html
+[SystemVerilog、VerilogをDoxygenでドキュメント化する](http://fpga.blog.jp/archives/14042402.html) の手順を参考に。
 
 ## UML描画ツール
 
