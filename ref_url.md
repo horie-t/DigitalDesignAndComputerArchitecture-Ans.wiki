@@ -4,9 +4,27 @@
 * [XCircuit](http://opencircuitdesign.com/xcircuit/)  
 回路図のドローイング・ソフト。Webページは古臭いけど、フリーのものの中ではこれが一番いいみたい。
 
-## タイミング・チャート エディタ
-* [WaveDrom](http://wavedrom.com/)  
-がいい感じみたい。
+## ソースコードのドキュメント・ツール
+
+* [Doxygen](http://www.doxygen.jp/)
+* [Doxygen Tools (including a Filter for SystemVerilog)](http://intelligentdv.com/downloads/index.html#doxygentools)
+
+を組み合わせて、ドキュメント化するのが良さそう。
+
+[SystemVerilog、VerilogをDoxygenでドキュメント化する](http://fpga.blog.jp/archives/14042402.html)の手順を参考に。
+
+http://fpga.blog.jp/archives/14042402.html
+
+## UML描画ツール
+
+タイミングの問題と、ステートマシンを扱うので、タイミング図と状態マシン図をサポートしている必要がある。
+
+* [PluntUML](http://plantuml.com/)  
+簡潔なテキストで書いて、PNGやSVGに出力できる。
+
+Doxygenと組み合わせて使うこともできる。
+
+タイミング図は、SystemVerilogのコードを書いて、シミュレーターの画像のスクリーンショットをとる方法もある。この方法だと、このコードを検証用コードのベースに流用できるかもしれない。
 
 ## FPGA
 * [FPGAの部屋のまとめ サイト](http://marsee101.web.fc2.com/)  
