@@ -49,3 +49,7 @@ https://booksite.elsevier.com/9780123944245/?ISBN=9780123944245
 
 https://booksite.elsevier.com/9780123944245/harris_solutions_odd.pdf
 
+## 単体テスト
+
+[SVUnit](http://agilesoc.com/open-source-projects/svunit/)  
+Verilog/SystemVerilog向けのテスト・フレームワーク
